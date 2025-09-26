@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="@dimen/section_margin_top">
+
+    <!-- Section Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="@dimen/home_padding"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tv_categories_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/categories_title"
+            android:textSize="@dimen/title_medium"
+            android:textColor="@color/section_title"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_view_all_categories"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/view_all"
+            android:textSize="@dimen/body_medium"
+            android:textColor="@color/view_all_text"
+            android:background="?attr/selectableItemBackground"
+            android:padding="4dp" />
+
+    </LinearLayout>
+
+    <!-- Categories Grid -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingHorizontal="@dimen/home_padding">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Science Category -->
+            <LinearLayout
+                android:id="@+id/category_science"
+                android:layout_width="@dimen/category_item_size"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginEnd="@dimen/category_spacing"
+                android:background="?attr/selectableItemBackground"
+                android:padding="8dp">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/science_cat"
+                    android:scaleType="centerCrop"
+                    android:background="@drawable/bg_circle"
+                    android:clipToOutline="true"/>
+
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/category_text_margin_top"
+                    android:text="@string/science"
+                    android:textSize="@dimen/body_small"
+                    android:textColor="@color/content_title"
+                    android:textAlignment="center" />
+
+            </LinearLayout>
+
+            <!-- History Category -->
+            <LinearLayout
+                android:id="@+id/category_history"
+                android:layout_width="@dimen/category_item_size"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginEnd="@dimen/category_spacing"
+                android:background="?attr/selectableItemBackground"
+                android:padding="8dp">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/history_cat"
+                    android:scaleType="centerCrop"
+                    android:background="@drawable/bg_circle"
+                    android:clipToOutline="true"/>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/category_text_margin_top"
+                    android:text="@string/history"
+                    android:textSize="@dimen/body_small"
+                    android:textColor="@color/content_title"
+                    android:textAlignment="center" />
+
+            </LinearLayout>
+
+            <!-- Arts Category -->
+
+            <!-- Nature Category -->
+            <LinearLayout
+                android:id="@+id/category_nature"
+                android:layout_width="@dimen/category_item_size"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginEnd="@dimen/category_spacing"
+                android:background="?attr/selectableItemBackground"
+                android:padding="8dp">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/nature_cat"
+                    android:scaleType="centerCrop"
+                    android:background="@drawable/bg_circle"
+                    android:clipToOutline="true"/>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/category_text_margin_top"
+                    android:text="@string/nature"
+                    android:textSize="@dimen/body_small"
+                    android:textColor="@color/content_title"
+                    android:textAlignment="center" />
+
+            </LinearLayout>
+
+            <!-- Technology Category -->
+            <LinearLayout
+                android:id="@+id/category_technology"
+                android:layout_width="@dimen/category_item_size"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="?attr/selectableItemBackground"
+                android:padding="8dp">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/tec_cat"
+                    android:scaleType="centerCrop"
+                    android:background="@drawable/bg_circle"
+                    android:clipToOutline="true"/>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/category_text_margin_top"
+                    android:text="@string/technology"
+                    android:textSize="@dimen/body_small"
+                    android:textColor="@color/content_title"
+                    android:textAlignment="center" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+</LinearLayout>

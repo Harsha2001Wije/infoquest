@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="@dimen/section_margin_top">
+
+    <!-- Section Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="@dimen/home_padding"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tv_recommended_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/recommended_title"
+            android:textSize="@dimen/title_medium"
+            android:textColor="@color/section_title"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_view_all_recommended"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/view_all"
+            android:textSize="@dimen/body_medium"
+            android:textColor="@color/view_all_text"
+            android:background="?attr/selectableItemBackground"
+            android:padding="4dp" />
+
+    </LinearLayout>
+
+    <!-- Recommended Content List -->
+    <LinearLayout
+        android:id="@+id/ll_recommended_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/home_padding">
+
+        <!-- We'll populate these dynamically or through separate layouts -->
+        <!-- For now, including the generic layout that will be customized -->
+        <include
+            android:id="@+id/content_black_holes"
+            layout="@layout/item_recommended_content" />
+
+        <include
+            android:id="@+id/content_roman_architecture"
+            layout="@layout/item_recommended_content" />
+
+        <include
+            android:id="@+id/content_quantum_computing"
+            layout="@layout/item_recommended_content" />
+
+    </LinearLayout>
+
+</LinearLayout>

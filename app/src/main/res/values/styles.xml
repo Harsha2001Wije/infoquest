@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Circle shape overlay used by ShapeableImageView -->
+<!--    <style name="ShapeAppearanceOverlay.InfoQuest.Circle">-->
+<!--        <item name="cornerFamily">rounded</item>-->
+<!--        <item name="cornerSize">50%</item> &lt;!&ndash; 50% makes a circle &ndash;&gt;-->
+<!--    </style>-->
+</resources>
+

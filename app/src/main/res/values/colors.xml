@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Login Screen Colors -->
+    <color name="background_light_blue">#EFF6FF</color>
+    <color name="primary_blue">#1D4ED8</color>
+    <color name="logo_background">#D1E9FF</color>
+    <color name="title_text">#1F2937</color>
+    <color name="subtitle_text">#6B7280</color>
+    <color name="label_text">#374151</color>
+    <color name="link_blue">#4285F4</color>
+    <color name="border_gray">#E5E7EB</color>
+    <color name="divider_gray">#E5E7EB</color>
+    <color name="hint_text">#9CA3AF</color>
+    <color name="input_background">#FFFFFF</color>
+    
+    <!-- Sign Up Screen Colors -->
+    <color name="signup_background">#EFF6FF</color>
+    <color name="signup_button_blue">#4285F4</color>
+    <color name="checkbox_unchecked">#E5E7EB</color>
+    <color name="terms_link_blue">#4285F4</color>
+    
+    <!-- Home Screen Colors -->
+    <color name="home_background">#EFF6FF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="did_you_know_background">#1D4ED8</color>
+    <color name="did_you_know_text">#FFFFFF</color>
+    <color name="category_science">#4285F4</color>
+    <color name="category_history">#D97706</color>
+    <color name="category_arts">#9333EA</color>
+    <color name="category_nature">#10B981</color>
+    <color name="category_technology">#6366F1</color>
+    <color name="section_title">#1F2937</color>
+    <color name="view_all_text">#4285F4</color>
+    <color name="content_title">#1F2937</color>
+    <color name="content_description">#6B7280</color>
+    <color name="duration_text">#9CA3AF</color>
+    
+    <!-- Quiz Colors -->
+    <color name="selected_option">#E3F2FD</color>
+    <color name="selected_option_text">#1976D2</color>
+    <color name="correct_answer">#4CAF50</color>
+    <color name="wrong_answer">#F44336</color>
+    <color name="quiz_primary">#3B82F6</color>
+    <color name="quiz_secondary">#6B7280</color>
+    
+    <!-- Profile Colors -->
+    <color name="profile_background">#EFF6FF</color>
+    <color name="profile_card">#FFFFFF</color>
+    <color name="achievement_background">#F8FAFC</color>
+    <color name="stats_text">#1F2937</color>
+    <color name="progress_background">#E5E7EB</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_tertiary">#9CA3AF</color>
+</resources>

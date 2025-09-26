@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/content_card_height"
+    android:layout_margin="@dimen/card_margin"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:cardElevation="@dimen/card_elevation"
+    app:cardBackgroundColor="@color/card_background"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Content Image with Play Button Overlay -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/content_image_height">
+
+            <ImageView
+                android:id="@+id/iv_content_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/black_hole"
+                android:contentDescription="@string/black_holes_title" />
+
+            <!-- Play Button Overlay -->
+            <ImageButton
+                android:id="@+id/btn_play"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_play_button"
+                android:src="@drawable/ic_play"
+                android:contentDescription="@string/play_video"
+                android:scaleType="centerInside" />
+
+        </FrameLayout>
+
+        <!-- Content Info -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="@dimen/content_padding">
+
+            <!-- Category Tag -->
+            <TextView
+                android:id="@+id/tv_content_category"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/science"
+                android:textSize="@dimen/body_small"
+                android:textColor="@color/category_science"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+
+            <!-- Content Title -->
+            <TextView
+                android:id="@+id/tv_content_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/black_holes_title"
+                android:textSize="@dimen/body_large"
+                android:textColor="@color/content_title"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:layout_marginBottom="4dp" />
+
+            <!-- Content Description -->
+            <TextView
+                android:id="@+id/tv_content_description"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:text="@string/black_holes_description"
+                android:textSize="@dimen/body_small"
+                android:textColor="@color/content_description"
+                android:maxLines="2"
+                android:ellipsize="end" />
+
+            <!-- Duration and Bookmark -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <!-- Duration with Clock Icon -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:layout_marginEnd="4dp"
+                        android:src="@drawable/ic_clock"
+                        android:contentDescription="Duration" />
+
+                    <TextView
+                        android:id="@+id/tv_duration"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/duration_4_min"
+                        android:textSize="@dimen/caption"
+                        android:textColor="@color/duration_text" />
+
+                </LinearLayout>
+
+                <!-- Bookmark Button -->
+                <ImageButton
+                    android:id="@+id/btn_content_bookmark"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_bookmark_outline"
+                    android:contentDescription="@string/bookmark_button"
+                    android:scaleType="centerInside" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
